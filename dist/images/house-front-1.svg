@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Foto Tampak Depan Rumah Semi Permanen">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe0ea"/>
+      <stop offset="100%" stop-color="#e8eff2"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3e26"/>
+      <stop offset="100%" stop-color="#5a2a18"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d5cec2"/>
+      <stop offset="100%" stop-color="#b9afa0"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b6543"/>
+      <stop offset="100%" stop-color="#6b4b2e"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ca39c"/>
+      <stop offset="100%" stop-color="#777e77"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="800" height="360" fill="url(#sky)"/>
+  <!-- Distant trees & neighbor roofs -->
+  <path d="M0 240 Q90 190 180 235 Q250 185 340 230 L340 360 L0 360 Z" fill="#5e7f61" opacity="0.65"/>
+  <path d="M560 220 Q660 175 740 220 L800 205 L800 360 L560 360 Z" fill="#4f7053" opacity="0.7"/>
+  <!-- Ground / narrow gang -->
+  <rect y="355" width="800" height="165" fill="url(#ground)"/>
+  <path d="M0 430 L800 415 L800 520 L0 520 Z" fill="#686f68"/>
+  <!-- House body -->
+  <rect x="135" y="185" width="510" height="185" fill="url(#wall)" stroke="#8c8376" stroke-width="2"/>
+  <!-- Unfinished exposed brick patch on lower wall -->
+  <g fill="#9d5841" opacity="0.75">
+    <rect x="145" y="305" width="38" height="16" rx="1"/>
+    <rect x="187" y="305" width="38" height="16" rx="1"/>
+    <rect x="165" y="325" width="38" height="16" rx="1"/>
+    <rect x="207" y="325" width="38" height="16" rx="1"/>
+    <rect x="148" y="345" width="38" height="16" rx="1"/>
+  </g>
+  <!-- Upper wooden plank gable -->
+  <rect x="135" y="185" width="510" height="75" fill="url(#wood)" opacity="0.88"/>
+  <g stroke="#543820" stroke-width="1.5" opacity="0.55">
+    <line x1="135" y1="203" x2="645" y2="203"/>
+    <line x1="135" y1="221" x2="645" y2="221"/>
+    <line x1="135" y1="239" x2="645" y2="239"/>
+  </g>
+  <!-- Clay tile roof + zinc porch awning -->
+  <polygon points="95,195 390,82 685,195" fill="url(#roof)"/>
+  <g stroke="#4a2112" stroke-width="1.5" opacity="0.45">
+    <line x1="150" y1="180" x2="630" y2="180"/>
+    <line x1="205" y1="155" x2="575" y2="155"/>
+    <line x1="265" y1="130" x2="515" y2="130"/>
+    <line x1="330" y1="105" x2="450" y2="105"/>
+  </g>
+  <!-- Corrugated awning -->
+  <polygon points="120,258 660,258 680,284 100,284" fill="#6b7280" stroke="#4b5563" stroke-width="1.5"/>
+  <!-- Door & Wooden Window -->
+  <rect x="275" y="268" width="84" height="102" fill="#5e4028" stroke="#3f2918" stroke-width="2"/>
+  <circle cx="347" cy="322" r="3.5" fill="#d1d5db"/>
+  <rect x="425" y="274" width="110" height="62" fill="#2d3b38" stroke="#5e4028" stroke-width="5"/>
+  <line x1="480" y1="274" x2="480" y2="336" stroke="#5e4028" stroke-width="4"/>
+  <line x1="425" y1="305" x2="535" y2="305" stroke="#5e4028" stroke-width="3"/>
+  <!-- Wooden porch pillars -->
+  <rect x="148" y="282" width="12" height="88" fill="#5b3e26"/>
+  <rect x="615" y="282" width="12" height="88" fill="#5b3e26"/>
+  <!-- Potted plants & buckets -->
+  <ellipse cx="195" cy="368" rx="18" ry="12" fill="#9a3412"/>
+  <path d="M180 356 Q195 315 212 356" fill="#2f6f3e"/>
+  <path d="M172 356 Q188 328 198 358" fill="#3f8f50"/>
+  <rect x="556" y="346" width="26" height="24" rx="2" fill="#1d4ed8"/>
+  <!-- Power pole wire -->
+  <path d="M0 120 Q280 148 560 115" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <!-- Subtle camera timestamp overlay -->
+  <rect x="18" y="476" width="278" height="26" rx="5" fill="#000000" opacity="0.52"/>
+  <text x="30" y="494" font-family="monospace" font-size="12" fill="#f8fafc">SURVEY CAM • KEL. SUKAJADI • TAMPAK DEPAN</text>
+</svg>

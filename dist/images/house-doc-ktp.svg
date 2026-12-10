@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Dokumen Verifikasi KTP & KK Tersamarkan">
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a17b56"/>
+      <stop offset="100%" stop-color="#7c5b3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#desk)"/>
+  <!-- KK Document sheet -->
+  <rect x="115" y="72" width="430" height="310" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="145" y="96" width="370" height="28" rx="4" fill="#005341" opacity="0.14"/>
+  <text x="165" y="115" font-family="sans-serif" font-size="13" font-weight="800" fill="#005341">KARTU KELUARGA • DOKUMEN VERIFIKASI (DISAMARKAN)</text>
+  <g fill="#cbd5e1">
+    <rect x="145" y="142" width="220" height="12" rx="3"/>
+    <rect x="145" y="164" width="370" height="10" rx="3"/>
+    <rect x="145" y="186" width="370" height="10" rx="3"/>
+    <rect x="145" y="208" width="320" height="10" rx="3"/>
+    <rect x="145" y="242" width="370" height="1" rx="1"/>
+    <rect x="145" y="258" width="370" height="14" rx="3"/>
+    <rect x="145" y="282" width="370" height="14" rx="3"/>
+    <rect x="145" y="306" width="340" height="14" rx="3"/>
+  </g>
+  <!-- Blurred/Redacted KTP Card -->
+  <g transform="translate(380,235) rotate(-5)">
+    <rect x="0" y="0" width="310" height="192" rx="14" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/>
+    <rect x="0" y="0" width="310" height="36" rx="14" fill="#0284c7"/>
+    <text x="20" y="24" font-family="sans-serif" font-size="12" font-weight="800" fill="#ffffff">KARTU TANDA PENDUDUK (UU PDP)</text>
+    <rect x="18" y="54" width="150" height="16" rx="4" fill="#0f172a" opacity="0.72"/>
+    <text x="24" y="66" font-family="monospace" font-size="11" fill="#f8fafc">327301********04</text>
+    <rect x="18" y="82" width="165" height="10" rx="3" fill="#e0f2fe"/>
+    <rect x="18" y="100" width="135" height="10" rx="3" fill="#e0f2fe"/>
+    <rect x="18" y="118" width="155" height="10" rx="3" fill="#e0f2fe"/>
+    <rect x="18" y="136" width="120" height="10" rx="3" fill="#e0f2fe"/>
+    <rect x="210" y="52" width="78" height="96" rx="6" fill="#e11d48" opacity="0.82"/>
+    <circle cx="249" cy="84" r="18" fill="#fde68a"/>
+    <path d="M222 142 Q249 108 276 142" fill="#1e293b"/>
+  </g>
+  <rect x="18" y="476" width="345" height="26" rx="5" fill="#000000" opacity="0.55"/>
+  <text x="30" y="494" font-family="monospace" font-size="12" fill="#f8fafc">SURVEY CAM • BERKAS KTP &amp; KK (SENSOR AKTIF)</text>
+</svg>

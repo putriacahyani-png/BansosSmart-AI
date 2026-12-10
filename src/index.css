@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-scale: 1;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+  scroll-behavior: smooth;
+}
+
+/* Mode Ramah Lansia: Teks lebih besar & target sentuh lega */
+html.elderly-text {
+  --font-scale: 1.1875; /* ~19px base */
+}
+
+html.elderly-text button,
+html.elderly-text a,
+html.elderly-text input,
+html.elderly-text select,
+html.elderly-text textarea {
+  min-height: 44px;
+}
+
+/* Mode Kontras Tinggi (High Contrast Accessibility) */
+html.high-contrast body {
+  background-color: #ffffff !important;
+  color: #020617 !important;
+}
+
+html.high-contrast .bg-surface,
+html.high-contrast .bg-surface-low {
+  background-color: #f8fafc !important;
+}
+
+html.high-contrast .border-outline-variant\/60,
+html.high-contrast .border-outline-variant\/40,
+html.high-contrast .border-outline-variant {
+  border-color: #0f172a !important;
+  border-width: 1.5px !important;
+}
+
+html.high-contrast .text-slate-400,
+html.high-contrast .text-slate-500,
+html.high-contrast .text-slate-600 {
+  color: #1e293b !important;
+}
+
+html.high-contrast .bg-primary {
+  background-color: #003b2e !important;
+}
+
+html.high-contrast .text-primary {
+  color: #003b2e !important;
+}
+
+html.high-contrast *:focus-visible {
+  outline: 3px solid #f59e0b !important;
+  outline-offset: 2px;
+}
+
+/* Scrollbar tipis & aksesibel sesuai Design.md */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f4f2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bec9c3;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #005341;
+}
+
+/* Utility animations */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.25s ease-out both;
+}
+
+@keyframes splashZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-splash-zoom {
+  animation: splashZoom 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes splashBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.animate-splash-bar {
+  animation: splashBar 1.75s ease-in-out both;
+}
+
+/* Print Styles for Berita Acara Muskel PDF */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
